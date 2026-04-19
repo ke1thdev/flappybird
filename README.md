@@ -33,7 +33,6 @@ Make sure your webcam is connected and accessible.
 
 ## Project Structure
 - **main.py** - Main game logic
-- **luludetector.py** - Hand/arm motion detection
 - **sprites/** - Game assets (images, sounds)
 - **high_score.txt** - High score storage
 - **requirements.txt** - Python dependencies
